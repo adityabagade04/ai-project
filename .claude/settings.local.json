@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest frontend -- --template react)",
+      "Bash(npm install)",
+      "Bash(npm install axios)",
+      "Bash(pip install -r requirements.txt)",
+      "Bash(py --version)",
+      "Bash(where python)",
+      "Bash(where python3)",
+      "Bash(where py)",
+      "Bash(PYTHON=\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\")",
+      "Bash(\"$PYTHON\" --version)",
+      "Bash(\"$PYTHON\" -m pip install -r \"/c/Users/user/OneDrive/Desktop/AI Agent/backend/requirements.txt\")",
+      "Bash(\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\" --version)",
+      "Bash(\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\" -m pip install -r \"/c/Users/user/OneDrive/Desktop/AI Agent/backend/requirements.txt\")",
+      "Bash(\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\" -c \":*)",
+      "Bash(npm run build)",
+      "Bash(npm install lucide-react sonner react-router-dom)",
+      "Bash(\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\" -m pip install \"python-jose[cryptography]==3.3.0\" \"passlib[bcrypt]==1.7.4\")",
+      "Bash(\"/c/Users/user/AppData/Local/Programs/Python/Python311/python.exe\" -m pip install \"bcrypt==4.0.1\")"
+    ]
+  }
+}
